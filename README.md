@@ -36,6 +36,8 @@ For clients that install bundles (Claude Desktop): download `slopcheck.mcpb` fro
 
 Listed in the official MCP Registry as `io.github.CakeCrusher/slopcheck`, and on Glama:
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cakecrusher-slopcheck-e1b7641c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cakecrusher-slopcheck-e1b7641c)
+
 [![slopcheck MCP server](https://glama.ai/mcp/servers/CakeCrusher/slopcheck/badges/score.svg)](https://glama.ai/mcp/servers/CakeCrusher/slopcheck)
 
 **Agent skill** ([`plugins/slopcheck`](plugins/slopcheck)): the same check as a skill, with no server to run. In Claude Code:

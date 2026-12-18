@@ -1,4 +1,6 @@
 # slopcheck-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cakecrusher-slopcheck-e1b7641c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cakecrusher-slopcheck-e1b7641c)
+
 
 An MCP server that lets an AI agent check an X post for slop before it posts.
 
